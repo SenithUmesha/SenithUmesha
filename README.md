@@ -16,22 +16,24 @@ senith@github ~ % status
 → probably fixing one last thing
 ```
 
-## currently cooking
+## shipped independent products
 
 ### [SetWise](https://github.com/SenithUmesha/setwise-app)
-native iOS workout + recovery companion. local-first, private, and built around the full plan → train → review loop.
+native iPhone and iPad workout + recovery companion. local-first, with private iCloud sync, independent backup/restore and lifetime Pro. [App Store](https://apps.apple.com/us/app/setwise-workout-recovery/id6796000747) · [website](https://setwise.senithumesha.com/)
 
-`SwiftUI` · `SwiftData` · `WidgetKit` · `App Intents` · `StoreKit 2`
+`SwiftUI` · `SwiftData` · `CloudKit` · `WidgetKit` · `App Intents` · `StoreKit 2`
 
 ### [BetterTrade](https://github.com/SenithUmesha/bettertrade-app)
-started as a trade journal. got slightly out of hand.
+cross-platform trading journal with structured reviews, explainable analytics, MT5 integration and Free/Pro access. [App Store](https://apps.apple.com/us/app/bettertrade-trading-journal/id6788230172) · [Google Play](https://play.google.com/store/apps/details?id=com.bettertrade.app) · [website](https://www.bettertrades.net/)
 
 `Flutter` · `Riverpod` · `Firebase` · `Cloudflare`
 
 ### [Orderly](https://github.com/SenithUmesha/orderly-app)
-offline-first order tracking for small businesses, with customer follow-up, payments, receipts, and sync that does not block the user.
+commercial offline-first order and customer management for small businesses, with payments, receipts, cloud sync and lifetime Pro. [App Store](https://apps.apple.com/us/app/orderly-order-tracker/id6783097161) · [Google Play](https://play.google.com/store/apps/details?id=lk.orderly.app) · [website](https://www.orderlyapp.app/)
 
 `Flutter` · `Drift / SQLite` · `Firebase`
+
+## other projects
 
 ### [TaleCraft](https://github.com/SenithUmesha/talecraft)
 branching stories + voice + hand gestures, because tapping choices was apparently too normal.
